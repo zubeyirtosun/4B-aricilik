@@ -1,0 +1,54 @@
+# Büyük dataset ve görüntü klasörleri
+2023/
+2025/
+goruntu-isle/
+honeycomb_dataset/
+datasets/
+
+# Model ağırlıkları ve checkpoint'ler
+*.pt
+*.pth
+*.weights
+*.onnx
+
+# Sonuç klasörleri
+runs/
+accuracy_improvement_results/
+real_world_test_2023_results/
+visual_validation_results/
+validation_results/
+test_results/
+yolov8_comparison/
+yolov8_comparison_optimized_200_epochs/
+conf015_detections_visualization/
+annotation_workspace/
+
+# Görüntü dosyaları
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# NumPy veri dosyaları
+*.npy
+*.npz
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# CSV ve JSON sonuç dosyaları (çok büyükse)
+*_results.csv
+*_results.json
+*.csv
+*.json
+
+# Geçici dosyalar
+*.tmp
+*.log
+.DS_Store
